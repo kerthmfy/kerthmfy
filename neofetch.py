@@ -196,7 +196,7 @@ def info_rows(d):
         kv("Kernel", "everybody says linux so.. linux", G),
         kv("Uptime", f"{uptime(d['first_commit'], today)} since first commit", G),
         kv("Packages", f"{d['repos']} repos, 1 cydia source", G),
-        kv("Theme", " i love skeuomorphism, always will be.", G),
+        kv("Theme", "i love skeuomorphism, always will be.", G),
         kv("Status", "alive", G),
         [],
         *lang_lines(d["languages"]),
