@@ -1,0 +1,6 @@
+The files in this folder are subsets of JetBrains Mono (Regular and Bold),
+Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono).
+
+JetBrains Mono is licensed under the SIL Open Font License, Version 1.1.
+Full license text: https://openfontlicense.org/open-font-license-official-text/
+The subsets are embedded in assets/neofetch.svg so the ASCII art lines up the same on every computer.

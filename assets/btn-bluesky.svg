@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168 40" width="168" height="40" role="img" aria-label="Bluesky">
+<title>Bluesky</title>
+<style>.p{animation:p 1.8s ease-in-out infinite}@keyframes p{0%,100%{opacity:0}50%{opacity:.55}}</style>
+<defs>
+  <linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fdfdfd"/><stop offset=".5" stop-color="#ececec"/><stop offset=".5" stop-color="#dedede"/><stop offset="1" stop-color="#fbfbfb"/></linearGradient>
+  <linearGradient id="hi" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity=".15"/></linearGradient>
+  <filter id="s" x="-10%" y="-20%" width="120%" height="160%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.5" flood-color="#000" flood-opacity=".35"/></filter>
+</defs>
+<rect x="4.5" y="4.5" width="159" height="31" rx="15.5" fill="url(#g)" stroke="#8a8a8a" filter="url(#s)"/>
+
+<rect x="12" y="6.5" width="144" height="12.5" rx="7.75" fill="url(#hi)" opacity=".85"/>
+<text x="84.0" y="25.0" text-anchor="middle" font-family="'Lucida Grande','Lucida Sans Unicode','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" fill="#111">Bluesky</text>
+</svg>

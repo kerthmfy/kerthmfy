@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 120" width="420" height="120" role="img" aria-label="Matinee-ios6: Letterboxd client for iOS 6. Work in progress.">
+<title>Matinee-ios6</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eceff3"/></linearGradient>
+  <linearGradient id="ic" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4ee28f"/><stop offset="1" stop-color="#118a4a"/></linearGradient>
+  <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity=".08"/></linearGradient>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="2" stdDeviation="2.2" flood-color="#000" flood-opacity=".35"/></filter>
+  <filter id="gs"><feDropShadow dx="0" dy="-1" stdDeviation=".3" flood-color="#000" flood-opacity=".35"/></filter>
+  <clipPath id="iconClip"><rect width="64" height="64" rx="14"/></clipPath>
+</defs>
+<rect x=".5" y=".5" width="419" height="119" rx="14" fill="url(#bg)" stroke="#c4cad3"/>
+<rect x="1.5" y="1.5" width="417" height="1" rx=".5" fill="#fff"/>
+<g transform="translate(18 28)">
+  <rect width="64" height="64" rx="14" fill="url(#ic)" filter="url(#sh)"/>
+  <g clip-path="url(#iconClip)" filter="url(#gs)"><rect x="13" y="29" width="38" height="22" rx="3" fill="#fff"/>
+      <path d="M12 24 l37 -8 l2 7 l-37 8z" fill="#fff"/>
+      <path d="M20 21 l6 7 M30 19 l6 7 M40 17 l6 7" stroke-width="3.5" stroke="#118a4a"/></g>
+  <path d="M0 14 a14 14 0 0 1 14 -14 h36 a14 14 0 0 1 14 14 v12 q-32 10 -64 0z" fill="url(#gloss)"/>
+  <rect x=".5" y=".5" width="63" height="63" rx="13.5" fill="none" stroke="#000" stroke-opacity=".18"/>
+</g>
+<text x="100" y="42" font-family="'Helvetica Neue',Helvetica,'Lucida Grande',Arial,sans-serif" font-size="18" font-weight="bold" fill="#1c1c1e">Matinee-ios6</text>
+<g font-family="'Helvetica Neue',Helvetica,'Lucida Grande',Arial,sans-serif" font-size="13" fill="#6a707a"><text x="100" y="66">Letterboxd client for iOS 6. Work in</text><text x="100" y="83">progress.</text></g>
+<circle cx="300" cy="37" r="5" fill="#438eff" stroke="#000" stroke-opacity=".15"/>
+<text x="309" y="41.5" font-family="'Helvetica Neue',Helvetica,'Lucida Grande',Arial,sans-serif" font-size="12" fill="#7d838c">Objective-C</text>
+<path d="M396 53.0 l7 7 l-7 7" fill="none" stroke="#a9b0ba" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
