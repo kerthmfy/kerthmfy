@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """neofetch-style card for the GitHub profile README  ->  assets/neofetch.svg
 
-On GitHub (.github/workflows/neofetch.yml runs it daily) it refreshes the numbers itself:
+GitHub workflows (.github/workflows/neofetch.yml runs it daily) refreshes the numbers itself:
 the repo list, stars and followers come from the GitHub API, then every repo is cloned to
 count languages, commits and lines changed.
 
@@ -192,15 +192,15 @@ def info_rows(d):
     return [
         [(NAME, G, True), ("@", WHITE, True), (USER, G, True)],
         [("─" * head, DIM, False)],
-        kv("OS", "iOS 6.1.3, jailbroken, on purpose", G),
-        kv("Kernel", "i can't code (allegedly)", G),
+        kv("OS", "FleshOS, unfortunately.", G),
+        kv("Kernel", "everybody says linux so.. linux", G),
         kv("Uptime", f"{uptime(d['first_commit'], today)} since first commit", G),
         kv("Packages", f"{d['repos']} repos, 1 cydia source", G),
-        kv("Theme", "skeuomorphic, never flat", G),
-        kv("Status", "thinking about thos beans", G),
+        kv("Theme", " i love skeuomorphism, always will be.", G),
+        kv("Status", "alive", G),
         [],
         *lang_lines(d["languages"]),
-        kv("Targets", "iOS 6 · iPod Classic · Android · the web", Y),
+        kv("Targets", " Legacy iOS · iPods · Android · yes  ", Y),
         [],
         kv("Building", "Marquee · Matinee · synclassic · Scrubbey", O),
         kv("", "ylite · imdb-ios6-revival · shrinkdatvidboi", O),
@@ -209,7 +209,7 @@ def info_rows(d):
         kv("Bluesky", "@kerthfyadao.bsky.social", R),
         kv("Mastodon", "@kerthfyadao@mastodon.social", R),
         kv("LinkedIn", "in/kerthfyadao", R),
-        kv("Hire me", "yes, please", R),
+        kv("Hire me", "..im begging at this point", R),
         [],
         kv("GitHub", f"{d['repos']} repos · {d['stars']} stars · {d['followers']} followers", P),
         kv("Commits", f"{d['commits']:,} · +{d['added']:,} / -{d['deleted']:,} lines", P),
