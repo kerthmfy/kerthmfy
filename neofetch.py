@@ -200,7 +200,7 @@ def info_rows(d):
         kv("Status", "alive", G),
         [],
         *lang_lines(d["languages"]),
-        kv("Targets", " Legacy iOS · iPods · Android · anything the exists ig  ", Y),
+        kv("Targets", " Legacy iOS · iPods · Android · anything that exists ig  ", Y),
         [],
         kv("Building", "....myself up to be better?", O),
         [],
